@@ -165,5 +165,6 @@ Total demo time: ~3 minutes. Practice it twice before presenting.
 
 ## Team
 
-Built at [Your College] Hackathon — February 11-12
-Team: [Names]
+Built at graphic era hill university Hackathon — February 11-12
+Team: void century coders
+
